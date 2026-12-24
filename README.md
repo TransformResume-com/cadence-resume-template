@@ -10,6 +10,14 @@
 
 A one-page A4 resume for MBA graduates and career switchers applying to strategy, consulting, finance and general management roles. A wide main column carries the profile, experience and leadership, with a one-line note on each employer under the role, while a narrow side column holds education, skills, languages, certifications and awards. Charcoal text with one ochre accent, no photo, and it reads well in applicant tracking systems and in black and white.
 
+## Who this is for
+
+A one-page A4 resume for MBA graduates and career switchers applying to strategy, consulting, finance and general management roles.
+
+## Keywords
+
+Cadence resume template, Cadence resume, A4 resume template, one page resume, free resume template, resume PDF download, online resume builder.
+
 ## What is Transform Resume
 
 A free resume builder with templates and an AI assistant.
